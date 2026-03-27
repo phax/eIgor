@@ -39,7 +39,7 @@
         <commons-compress.version>1.9</commons-compress.version>
         <phschematron.version>3.0.1</phschematron.version>
         <jstreams.version>1.1</jstreams.version>
-        <plexus-utils.version>3.0.24</plexus-utils.version>
+        <plexus-utils.version>4.0.3</plexus-utils.version>
         <jdom.version>2.0.6</jdom.version>
         <jaxen.version>1.1.6</jaxen.version>
         <commons-io.version>2.5</commons-io.version>
